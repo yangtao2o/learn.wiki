@@ -7,7 +7,7 @@
 * js框架，如vue.js
 * 移动端方向
 ## My Log
-* [2017/08/15](https://github.com/yizhehu/learninglog.wiki.git)
+* [2017/08/15](https://github.com/yizhehu/learninglog/wiki/log)
 
 
 
