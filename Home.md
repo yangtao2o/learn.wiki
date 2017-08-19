@@ -1,4 +1,4 @@
-# My Learning Log 
+# My Learning Tasks 
 ## 2017年下半年技术学习计划 
 * 主攻JS
 * bootstrap
@@ -6,8 +6,8 @@
 * sass/less
 * js框架，如vue.js
 * 移动端方向
+# My Log
+* [2017/08/15](https://github.com/yizhehu/learninglog.wiki.git)
 
-#### 2017/08/19/周六
-_AM：_
-* **慕课网**《bootstrap快速入门》
+
 
