@@ -17,9 +17,9 @@ _AM：_
         * `.form-inline`---它的所有元素是内联的，向左对齐的，标签是并排的。
         * `.form-group`---把标签和控件放在一个带有 class .form-group 的 <div> 中。这是获取最佳间距所必需的。
         * `.form-control`---向所有的文本元素 <input>、<textarea> 和 <select> 添加 class ="form-control" 。 
-        * 按钮`.btn`; 
+        * 按钮`.btn`; #### 
 
 [![bootstrap](https://ss3.bdstatic.com/70cFv8Sh_Q1YnxGkpoWK1HF6hhy/it/u=3502285004,1711828451&fm=26&gp=0.jpg)](http://www.bootcss.com/) 
-#### 123
+
 _渐进_
 
