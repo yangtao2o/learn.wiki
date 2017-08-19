@@ -3,9 +3,11 @@
 #### 2017/08/19/周六
 _AM：_
 * **慕课网**《[bootstrap快速入门](http://www.imooc.com/learn/826)》
-* **参考文档**[菜鸟教程](http://www.runoob.com/bootstrap/bootstrap-tutorial.html)
+* **参考文档**[菜鸟教程](http://www.runoob.com/bootstrap/bootstrap-tutorial.html) 
 
+[![bootstrap](https://ss3.bdstatic.com/70cFv8Sh_Q1YnxGkpoWK1HF6hhy/it/u=3502285004,1711828451&fm=26&gp=0.jpg)](http://www.bootcss.com/)
 1. _环境搭建_，由于bootstrap是在jquery的基础上开发，所以需要在此之前引入jquery.js文件；
+
 2. _全局样式_
     * **标题**---h1(36px)、h2(30px)、h3(24px)、h4(18px)、h5(14px)、h6(12px)
         * h1\~h6(.h1\~.h6)
@@ -16,12 +18,30 @@ _AM：_
     * **表单**
         * 向父 <form> 元素添加 role="form"。
         * `.form-inline`---它的所有元素是内联的，向左对齐的，标签是并排的。
-        * `.form-group`---把标签和控件放在一个带有 class .form-group 的 <div> 中。这是获取最佳间距所必需的。
-        * `.form-control`---向所有的文本元素_<input>、<textarea> 和 <select> 添加 class ="form-control"_   
+        * `.form-group`---把标签和控件放在一个带有` class .form-group 的 <div>` 中。这是获取最佳间距所必需的。
+        * `.form-control`---向所有的文本元素`<input>、<textarea> 和 <select> 添加 class ="form-control"`
+    * 按钮`.btn`; 
 
-* 按钮`.btn`; 
-#### 
-[![bootstrap](https://ss3.bdstatic.com/70cFv8Sh_Q1YnxGkpoWK1HF6hhy/it/u=3502285004,1711828451&fm=26&gp=0.jpg)](http://www.bootcss.com/) 
+3. _Bootstrap渐进_
+    * **Viewport**----`<meta name="viewport" content="width=device-width, initial-scale=1.0">`
+        * `initial-scale=1.0 确保网页加载时，以 1:1 的比例呈现，不会有任何的缩放。`
+        * `user-scalable=no 可以禁用其缩放（zooming）功能`
+        * `maximum-scale=1.0 与 user-scalable=no 一起使用。这样禁用缩放功能后，用户只能滚动屏幕，就能让您的网站看上去更像原生应用的感觉。`
+    * `<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">`
+    * [使用Flexible实现手淘H5页面的终端适配](http://www.w3cplus.com/mobile/lib-flexible-for-html5-layout.html)
+    * 手淘经过多年的摸索和实战，总结了一套移动端适配的方案——[flexible](https://github.com/amfe/lib-flexible)方案。
+ 
+_PM：_ 
 
-_PM：_
+4. _Bootstrap渐进_
 
+    * **栅格布局**---`col-md-offset-\*(1到11)`
+    * **单位**
+        * px---是相对于屏幕分辨率的单位，无法跟随屏幕放大缩小；
+        * em---会继承父级元素的字体大小；
+        * rem---会继承根元素的字体大小；`html {font-size: 62.5%;}`
+    * **字体图标**---[Bootstrap图标](http://www.runoob.com/try/demo_source/bootstrap3-glyph-icons.htm)
+        * `<span class="glyphicon glyphicon-search"></span>`
+    * 其他字体图标：
+        * [iconfont](http://www.iconfont.cn/home/index)，阿里妈妈MUX倾力打造的矢量图标管理、交流平台，设计师将图标上传到Iconfont平台，用户可以自定义下载多种格式的icon，平台也可将图标转换为字体，便于前端工程师自由调整与调用。
+        * [Font Awesome](http://fontawesome.dashgame.com/)，一套绝佳的图标字体库和CSS框架。
