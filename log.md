@@ -12,7 +12,7 @@ _AM：_
     * **文本** p:`font-size：14px;ling-height:20px;margin-bottom:10px;`
         * 对齐：`.text-left .text-center .text-right`
         * 大小写：`.text-lowercase .text-uppercase .text-capitalize`
-    * **表格**
+
     * **表单**
         * 向父 <form> 元素添加 role="form"。
         * `.form-inline`---它的所有元素是内联的，向左对齐的，标签是并排的。
