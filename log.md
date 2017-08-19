@@ -23,4 +23,5 @@ _AM：_
         * `.form-control`---向所有的文本元素 <input>、<textarea> 和 <select> 添加 class ="form-control" 。
     
     * **按钮**---`.btn`
-    * **渐进**
+
+2. _bootstrap渐进_
