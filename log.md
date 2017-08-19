@@ -20,5 +20,5 @@ _AM：_
         * 按钮`.btn`;
 [![bootstrap](https://ss3.bdstatic.com/70cFv8Sh_Q1YnxGkpoWK1HF6hhy/it/u=3502285004,1711828451&fm=26&gp=0.jpg)](http://www.bootcss.com/) 
 
-3. _渐进_
+_渐进_
 
