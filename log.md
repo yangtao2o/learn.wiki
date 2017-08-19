@@ -17,45 +17,7 @@ _AM：_
         * 向父 <form> 元素添加 role="form"。
         * `.form-inline`---它的所有元素是内联的，向左对齐的，标签是并排的。
         * `.form-group`---把标签和控件放在一个带有 class .form-group 的 <div> 中。这是获取最佳间距所必需的。
-        * `.form-control`---向所有的文本元素 <input>、<textarea> 和 <select> 添加 class ="form-control" 。  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        * `.form-control`---向所有的文本元素_<input>、<textarea> 和 <select> 添加 class ="form-control"_   
 
 * 按钮`.btn`; 
 #### 
