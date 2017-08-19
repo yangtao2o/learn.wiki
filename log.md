@@ -6,6 +6,7 @@ _AM：_
 * **参考文档**[菜鸟教程](http://www.runoob.com/bootstrap/bootstrap-tutorial.html)
 1. _环境搭建_，由于bootstrap是在jquery的基础上开发，所以需要在此之前引入jquery.js文件；
 2. _全局样式_
+3. _bootstrap渐进_
     * **标题** h1(36px)、h2(30px)、h3(24px)、h4(18px)、h5(14px)、h6(12px)
         * h1\~h6(.h1\~.h6)
         * .small
@@ -15,10 +16,10 @@ _AM：_
     * **表格**
     * **表单**
         * 向父 <form> 元素添加 role="form"。
-        * `.form-inline`---它的所有元素是内联的，向左对齐的，标签是并排的
+        * `.form-inline`---它的所有元素是内联的，向左对齐的，标签是并排的。
         * `.form-group`---把标签和控件放在一个带有 class .form-group 的 <div> 中。这是获取最佳间距所必需的。
         * `.form-control`---向所有的文本元素 <input>、<textarea> 和 <select> 添加 class ="form-control" 。
- 
+     * **按钮**---`.btn`；
 
 
 3. _bootstrap渐进_
