@@ -9,5 +9,5 @@ _AM：_
     * h1\~h6(.h1\~.h6)
     * .small
   * **文本** p:`font-size：14px;ling-height:20px;margin-bottom:10px;`
-    * 对齐：`.text-left/ .text-center/ .text-right`
-    * 大小写：`.text-lowercase/ .text-uppercase/ .text-capitalize`
+    * 对齐：`.text-left .text-center .text-right`
+    * 大小写：`.text-lowercase .text-uppercase .text-capitalize`
