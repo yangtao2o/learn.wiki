@@ -9,8 +9,23 @@
 * **[Git - 简易指南](http://www.bootcss.com/p/git-guide/)**
 * **[Grunt](https://gruntjs.com/)**---项目构建工具
 * **[Gulp](http://www.gulpjs.com.cn/)**---用自动化构建工具增强你的工作流程！
-* **[Webpack](https://webpack.bootcss.com/)**---前端资源模块化管理和打包工具
+* **[Webpack](https://webpack.bootcss.com/)**---前端资源模块化管理和打包工具 
+* _为方便单独导入特效文件，Bootstrap V3.2中提供了12种[JavaScript插件](https://github.com/twbs/bootstrap/tree/v4-dev/js)，他们分别是：_
 
+* | 序号 | 插件名称    |  插件文件  |
+  | --------   | :-----   | :---- |
+  | 01 | 动画过渡（Transitions）| transition.js |
+  | 02 | 模态弹窗（Modal）| modal.js |
+  | 03 | 下拉菜单（Dropdown）| dropdown.js |
+  | 04 | 滚动侦测（Scrollspy）| scrollspy.js |
+  | 05 | 选项卡（Tab）| tab.js |
+  | 06 | 提示框（Tooltips）| tooltop.js |
+  | 07 | 弹出框（Popover）| popover.js |
+  | 08 | 警告框（Alert）| alert.js |
+  | 09 | 按钮（Buttons）| button.js |
+  | 10 | 折叠/手风琴（Collapse）| collapse.js |
+  | 11 | 图片轮播Carousel| carousel.js |
+  | 12 | 自动定位浮标Affix| affix.js |
 
 
 #### 2017/08/19/周六
