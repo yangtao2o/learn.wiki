@@ -13,7 +13,7 @@
 * _为方便单独导入特效文件，Bootstrap V3.2中提供了12种[JavaScript插件](https://github.com/twbs/bootstrap/tree/v4-dev/js)，他们分别是：_
 
 * | 序号 | 插件名称    |  插件文件  |
-  | --------   | :-----   | :---- |
+  | :--------:   | :-----------------------   | :------------------------ |
   | 01 | 动画过渡（Transitions）| transition.js |
   | 02 | 模态弹窗（Modal）| modal.js |
   | 03 | 下拉菜单（Dropdown）| dropdown.js |
@@ -24,8 +24,8 @@
   | 08 | 警告框（Alert）| alert.js |
   | 09 | 按钮（Buttons）| button.js |
   | 10 | 折叠/手风琴（Collapse）| collapse.js |
-  | 11 | 图片轮播Carousel| carousel.js |
-  | 12 | 自动定位浮标Affix| affix.js |
+  | 11 | 图片轮播（Carousel）| carousel.js |
+  | 12 | 自动定位浮标（Affix）| affix.js |
 
 
 #### 2017/08/19/周六
