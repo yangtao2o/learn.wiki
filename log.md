@@ -1,6 +1,12 @@
 > 业精于勤荒于嬉
 ## 前端路漫漫，慢慢修
 
+#### 2017/08/24/周四
+* **[Ruby](http://www.runoob.com/ruby/ruby-tutorial.html)**（一种面向对象程序设计的脚本语言）
+* **[Liquid](http://www.jianshu.com/p/b11bc7b3306c)**（一门为灵活的 web 应用而设计的面向客户的模板语言。）
+* **[WebAssembly](http://webassembly.org/)**（面向 web 应用的编译格式）
+    * [如何评论浏览器最新的 WebAssembly 字节码技术？](https://www.zhihu.com/question/31415286)
+    * [【译】WebAssembly 初尝](https://segmentfault.com/a/1190000006575460?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io)
 #### 2017/08/23/周三
 
 * **[前端框架、资料汇集](http://www.bootcss.com/)**
