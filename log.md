@@ -1,6 +1,15 @@
 > 业精于勤荒于嬉
 ## 前端路漫漫，慢慢修
 
+#### 2017/08/28/周一
+【前端实时可视化开发工具】
+* **[LiveStyle](http://livestyle.io/)** --- CSS/Less/Sass
+* **[LiveStyle初体验](http://www.jianshu.com/p/d23ff3cf1d33)**
+    * 安装Chrome插件：LiveStyle应用
+    * 安装Sublime Text插件：LiveStyle（目前我的sublime text找不到此插件）
+* **[LiveReload](http://livereload.com/)** --- 所有文件（连接失败）
+* [LiveReload插件安装、配置及用法 ](http://blog.csdn.net/neet007/article/details/51694643)
+
 #### 2017/08/24/周四
 * **[Ruby](http://www.runoob.com/ruby/ruby-tutorial.html)**（一种面向对象程序设计的脚本语言）
 * **[Liquid](http://www.jianshu.com/p/b11bc7b3306c)**（一门为灵活的 web 应用而设计的面向客户的模板语言。）
