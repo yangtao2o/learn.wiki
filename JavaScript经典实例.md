@@ -2,17 +2,29 @@
 
 ## 目录
 
-[第1章](#第1章) 
+[第1章 JavaScript不只是简单的构件块](#chapter-one) 
+* [1.1 JavaScript对象、基本类型和字面值之间的区别](#1-1)
+* [1.2 从字符串提取一个列表](#1-2)
+* [1.3 检查一个存在的、非空的字符串](#1-3)
+* [1.4 插入特殊字符](#1-4)
+* [1.5 使用新字符串替换模式](#1-5)
+* [1.6 找到并突出显示一个模式的所有实例](#1-6)
+* [1.7 使用捕获圆括号交换一个字符串中的单词](#1-7)
+* [1.8 使用命名实体来替代HTML标签](#1-8)
+* [1.9 ISO 8610格式的日期转换为Date对象可接受的一种形式](#1-9)
+* [1.10 使用带有定时器的函数闭包](#1-10)
+* [1.11 记录两个事件之间消耗的时间](#1-11)
+* [1.12 十进制数转化为十六进制值](#1-12)
+* [1.13 想要将表中一列的所有数字加和](#1-13)
 
-[1.1 JavaScript对象、基本类型和字面值之间的区别](#1-1)
+[第2章](#chapter-two) 
 
-[第2章](#第2章) 
+* [2.1 JavaScript 锚点测试](#2-1)
 
-[2.1 JavaScript 锚点测试](#2-1)
+### <h3 id="chapter-one">第1章 JavaScript不只是简单的构件块</h3>
+#### <h4 id="1-1">1.1 JavaScript对象、基本类型和字面值之间的区别</h4>
+* 5种基本类型：字符串、数值、布尔值、null、undefined，有3个有对应的构造方法对象:string、Number、Boolean 
 
-### 第1章
-<h4 id="1-1">1.1 JavaScript对象、基本类型和字面值之间的区别</h4>
-* 5种基本类型：字符串、数值、布尔值、null、undefined，有3个有对应的构造方法对象:string、Number、Boolean
 * 基本类型变量严格等于字面值，而对象实例则不会，因为基本类型是按值来比较的，而值是字面值
 
 ```
@@ -21,12 +33,12 @@ var num2 = new Number(123);
 console.log(typeof num1);  //number 
 console.log(typeof num2);  //object
 ```
-#### 1.2 从字符串提取一个列表
-    * 提取之前：`This is a list of items: cherries, limes, oranges, apples.`
-    * 提取之后：`['cherries','limes','oranges','apples']`
-    * **[indexOf()](http://www.w3school.com.cn/jsref/jsref_indexOf.asp)** 方法可返回某个指定的字符串值在字符串中首次出现的位置。
-    * **[substring()](http://www.w3school.com.cn/jsref/jsref_substring.asp)** 方法用于提取字符串中介于两个指定下标之间的字符。
-    * **[split()](http://www.w3school.com.cn/jsref/jsref_split.asp)** 方法用于把一个字符串分割成字符串数组。
+#### <h4 id="1-2">1.2 从字符串提取一个列表</h4>
+* 提取之前：`This is a list of items: cherries, limes, oranges, apples.`
+* 提取之后：`['cherries','limes','oranges','apples']`
+* **[indexOf()](http://www.w3school.com.cn/jsref/jsref_indexOf.asp)** 方法可返回某个指定的字符串值在字符串中首次出现的位置。
+* **[substring()](http://www.w3school.com.cn/jsref/jsref_substring.asp)** 方法用于提取字符串中介于两个指定下标之间的字符。
+* **[split()](http://www.w3school.com.cn/jsref/jsref_split.asp)** 方法用于把一个字符串分割成字符串数组。
 
 ```
 var sentence = 'This is one sentence. This is a sentence with a list of items: cherries, oranges, apples, bananas. That was the list of items.';
@@ -42,25 +54,27 @@ fruits.forEach(function(elmnt,indx,arry) {
 });
 console.log(fruits);  //["cherries", "oranges", "apples", "bananas"]
 ```
-#### 1.3 检查一个存在的、非空的字符串
+#### <h4 id="1-3">1.3 检查一个存在的、非空的字符串</h4>
 * 想要验证一个变量已经定义了，是一个字符串，并且它不为空
 
 ```
 if(typeof unknowVariable === 'string' && unknowVariable.length > 0) {...}
 ```
-#### 1.4 插入特殊字符
+#### <h4 id="1-4">1.4 插入特殊字符</h4>
 * 想要向字符串中插入一个特殊字符，例如一个换行
 * 转义序列都以一个*反斜杠* 开始（\）
-#### 1.5 使用新字符串替换模式
+
+#### <h4 id="1-5">1.5 使用新字符串替换模式</h4>
 * 使用String对象的replace方法和一个 **[正则表达式](http://www.runoob.com/js/js-regexp.html)**
 * **[replace()](http://www.w3school.com.cn/jsref/jsref_replace.asp)** 方法用于在字符串中用一些字符替换另一些字符，或替换一个与正则表达式匹配的子串。
-#### 正则表达式特殊字符
+
+#### <h4 id="regexp">正则表达式特殊字符</h4>
 
 | 字符 | 匹配  | 例子 |
 | -----  | ----- | ----- |
 | ^ | 匹配输入的开头     | /^This/ 匹配This is... |
 | $ | 匹配输入的结束     | /end$/ 匹配This is the end |
-| * | 匹配0次或多次     | /se*/ 匹配s seeee或se |
+| \* | 匹配0次或多次     | /se\*/ 匹配s seeee或se |
 | ? | 匹配0次或1次      | /ap?/ 匹配apple and and |
 | + | 匹配1次或多次     | /ap+/ 匹配apple 但是不匹配and |
 | {n} | 严格匹配n次     | /ap{2}/ 严格匹配apple 但是不匹配apie |
@@ -88,7 +102,7 @@ var replacement = searchString.replace(re, 'place');
 console.log(replacement);  //Now is the place, this is the place
 ```
 
-#### 1.6 找到并突出显示一个模式的所有实例
+#### <h4 id="1-6">1.6 找到并突出显示一个模式的所有实例</h4>
 * RegExp **[exec()](http://www.w3school.com.cn/jsref/jsref_exec_regexp.asp)** 方法用于检索字符串中的正则表达式的匹配
 * RegExpObject.exec(string)
 * 返回一个数组，其中存放匹配的结果。如果未找到匹配，则返回值为 null
@@ -148,7 +162,7 @@ document.getElementById("searchSubmit").onclick = function() {
 
 }
 ```
-#### 1.7 使用捕获圆括号交换一个字符串中的单词
+#### <h4 id="1-7">1.7 使用捕获圆括号交换一个字符串中的单词</h4>
 * 交换名称，让姓氏先出现
 * 解决：使用捕获圆括号和一个正则表达式在字符串中找到并记住他们的名字，然后互换他们
 * **[replace()](http://www.w3school.com.cn/jsref/jsref_replace.asp)** 方法用于在字符串中用一些字符替换另一些字符，或替换一个与正则表达式匹配的子串。
@@ -169,7 +183,7 @@ var myNewName = myName.replace(nameRe, "$2 $1");
 console.log(myNewName);  //Yang Tao
 ```
 
-#### 1.8 使用命名实体来替代HTML标签
+#### <h4 id="1-8">1.8 使用命名实体来替代HTML标签</h4>
 * 使用正则表达式把尖括号(<>)转换为命名的实体：&lt;和&gt;
 
 ```
@@ -178,7 +192,7 @@ pieceOfHtml = pieceOfHtml.replace(/</g, "&lt;");
 pieceOfHtml = pieceOfHtml.replace(/>/g, "&gt;");
 console.log(pieceOfHtml); //&lt;p&gt;This is a &lt;span&gt;paragraph&lt;/span&gt;&lt;/p&gt;
 ```
-#### 1.9 ISO 8610格式的日期转换为Date对象可接受的一种形式
+#### <h4 id="1-9">1.9 ISO 8610格式的日期转换为Date对象可接受的一种形式</h4>
 
 ```
 var dtstr = "2014-3-04T19:35:32Z";
@@ -191,8 +205,8 @@ dtcomps[1]--;
 var convdt = new Date(Date.UTC.apply(null, dtcomps));
 console.log(convdt.toString());  //Wed Mar 05 2014 03:35:32 GMT+0800 (中国标准时间)
 ```
-#### 1.10 使用带有定时器的函数闭包
-*使用一个匿名函数作为setInterval()或setTimeout()方法调用的第一个参数
+#### <h4 id="1-10">1.10 使用带有定时器的函数闭包</h4>
+* 使用一个匿名函数作为setInterval()或setTimeout()方法调用的第一个参数
 
 ```
 var intervalId = null;
@@ -211,7 +225,7 @@ function startBox() {
     }
 }
 ```
-#### 1.11 记录两个事件之间消耗的时间
+#### <h4 id="1-11">1.11 记录两个事件之间消耗的时间</h4>
 * 在第一个事件发生的时候，创建一个Date对象，当第二个时间发生的时候，创建一个新的Date对象，并且从第二个对象中减去第一个对象。两者之间的差以毫秒表示的，要转换为秒，就除以1000
 * 两个日期可以相减，但是相加就成了拼接字符串
 
@@ -227,14 +241,14 @@ function doEvent() {
     console.log(diff);   //25001
 }
 ```
-#### 1.12 十进制数转化为十六进制值
+#### <h4 id="1-12">1.12 十进制数转化为十六进制值</h4>
 * 使用Number对象的 **[toString()](http://www.w3school.com.cn/jsref/jsref_toString_boolean.asp)** 方法
 
 ```
 var num = 255;
 console.log(num.toString(16));  //ff
 ```
-#### 1.13 想要将表中一列的所有数字加和
+#### <h4 id="1-13">1.13 想要将表中一列的所有数字加和</h4>
 * 遍历表中包含了数字值的列，将其转换为数字，并加和
 * **[querySelector()](http://www.runoob.com/jsref/met-document-queryselector.html)**  方法返回文档中匹配指定 CSS 选择器的一个元素
 * 如果你需要返回所有的元素，请使用 querySelectorAll() 方法替代
@@ -249,7 +263,7 @@ for(var i=0, l=cells.length; i<l; i++) {
 }
 ```
 
-### 第2章
-<h4 id="2-1">2.1 测试第2章</h4>
+### <h3 id="chapter-two">第2章 那啥傻傻</h3>
+#### <h4 id="2-1">2.1 测试第2章</h4>
 
-## [【返回目录】](#目录)
+## [返回目录](#目录)
