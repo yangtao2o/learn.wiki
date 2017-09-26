@@ -2,13 +2,13 @@
 
 ## 目录
 
-[第1章](wiki/JavaScript经典实例/#第1章) 
+[第1章](#第1章) 
 
-[1.1 JavaScript对象、基本类型和字面值之间的区别](wiki/JavaScript经典实例/#1-1)
+[1.1 JavaScript对象、基本类型和字面值之间的区别](#1-1)
 
-[第2章](wiki/JavaScript经典实例/#第2章) 
+[第2章](#第2章) 
 
-[2.1 JavaScript 锚点测试](wiki/JavaScript经典实例/#2-1)
+[2.1 JavaScript 锚点测试](#2-1)
 
 ### 第1章
 <h4 id="1-1">1.1 JavaScript对象、基本类型和字面值之间的区别</h4>
@@ -252,4 +252,4 @@ for(var i=0, l=cells.length; i<l; i++) {
 ### 第2章
 <h4 id="2-1">2.1 测试第2章</h4>
 
-## [【返回目录】](wiki/JavaScript经典实例/#目录)
+## [【返回目录】](#目录)
