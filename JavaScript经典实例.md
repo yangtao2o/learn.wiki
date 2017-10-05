@@ -16,6 +16,9 @@
 * [1.11 记录两个事件之间消耗的时间](#1-11)
 * [1.12 十进制数转化为十六进制值](#1-12)
 * [1.13 想要将表中一列的所有数字加和](#1-13)
+* [1.14 在角度和弧度之间转换](#1-14)
+* [1.15 找到页面元素可容纳的一个圆的半径和圆心](#1-15)
+* [1.16 计算圆弧的长度](#1-16)
 
 [第2章](#chapter-two) 
 
@@ -262,7 +265,88 @@ for(var i=0, l=cells.length; i<l; i++) {
     sum += parseFloat(cells[i].firstChild.data);
 }
 ```
+#### <h4 id="1-14">1.14 在角度和弧度之间转换</h4>
+* 将角度转换为弧度
 
+```
+var radians = degrees * (Math.PI / 180);
+
+```
+* 将弧度转化为角度
+
+```
+var degrees = radians * (180 / Math.PI);
+```
+#### <h4 id="1-15">1.15 找到页面元素可容纳的一个圆的半径和圆心</h4>
+* [Math.min(x,y)](http://www.w3school.com.cn/jsref/jsref_min.asp)方法可返回指定的数字中带有最低值的数字。
+* 求出宽度和高度中较小的一个，用其除以2得到半径
+
+```
+var circleRadius = Math.min(elemengWidth, elemengHeight) / 2;
+```
+
+* 给指定页面元素的宽度、高度，通过将二者都除以2来找到其中心点
+
+```
+var x = elemengWidth / 2;
+var y = elemengHeight / 2;
+```
+* [Window.getComputedStyle()](https://developer.mozilla.org/zh-CN/docs/Web/API/Window/getComputedStyle)方法给出应用活动样式表后的元素的所有CSS属性的值，并解析这些值可能包含的任何基本计算。
+* [getComputedStyle()](http://www.zhangxinxu.com/wordpress/2012/05/getcomputedstyle-js-getpropertyvalue-currentstyle/)
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>将一个SVG圆放入到一个div元素中</title>
+	<style type="text/css">
+		#elem {
+			width: 100%;
+			height: 500px;
+			border: 1px solid #ddd;
+			background-color: #ddd;
+		}
+	</style>
+</head>
+<body>
+
+	<div id="elem">
+		<svg width="100%" height="100%">
+			<circle id="circ" width="10" height="10" r="10" fill="#f90">
+		</svg>
+	</div>
+
+
+	<script type="text/javascript">
+	window.onload = window.onresize = function() {
+		var box = document.getElementById("elem");
+		var style = window.getComputedStyle(box, null);
+		var width = parseInt(style.getPropertyValue("width"));
+		var height = parseInt(style.getPropertyValue("height"));
+		console.log('w', width, 'h', height);
+		var x = width / 2;
+		var y = height / 2;
+
+		var circleRadius = Math.min(width, height) / 2;
+
+		var circ = document.getElementById("circ");
+		circ.setAttribute("r", circleRadius);
+		circ.setAttribute("cx", x);
+		circ.setAttribute("cy", y);
+		console.log('r', circleRadius, ' cx', x, ' cy', y);
+	}
+	</script>
+</body>
+</html>
+```
+#### <h4 id="1-16">1.16 计算圆弧的长度</h4>
+* 给定了一个圆的半径及圆弧角的角度值，求该圆弧的长度
+* 使用`Math.PI`把角度转换为弧度，并在公式中使用该结果来求得圆弧的长度
+```
+var radians = degrees * (Math.PI / 180);
+var arclength = radians * radians;
+```
 ### <h3 id="chapter-two">第2章 那啥傻傻</h3>
 #### <h4 id="2-1">2.1 测试第2章</h4>
 
