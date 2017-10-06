@@ -347,7 +347,91 @@ var y = elemengHeight / 2;
 var radians = degrees * (Math.PI / 180);
 var arclength = radians * radians;
 ```
-### <h3 id="chapter-two">第2章 那啥傻傻</h3>
-#### <h4 id="2-1">2.1 测试第2章</h4>
+### <h3 id="chapter-two">第2章 JavaScript数组</h3>
+#### <h4 id="2-1">2.1 在数组中搜索</h4>
+* `indexOf()、lastIndexOf()`
+```
+var animals = new Array('dog', 'cat', 'seal', 'elephant', 'walrus', 'lion');
+var index = animals.indexOf('cat');
+var index2 = animals.lastIndexOf('lion');
+console.log('i',index);  //1
+console.log('i2',index2);  //5
+```
+* [findIndex()](http://www.runoob.com/jsref/jsref-findindex.html) 方法返回传入一个测试条件（函数）符合条件的数组第一个元素位置。
+```
+var nums = [2, 4, 199, 80, 400, 30, 90];
+var over = nums.findIndex(function(ele) {
+	return (ele >= 100);
+});
+console.log('nums',nums[over]);  //199
+```
+
+#### <h4 id="2-2">2.2 用concat()和apply()将一个二维数组扁平化</h4>
+
+* concat() 方法用于连接两个或多个数组。该方法不会改变现有的数组，而仅仅会返回被连接数组的一个副本。
+    * `arrayObject.concat(arrayX,arrayX,......,arrayX)`
+```
+var fruitarray = [];
+fruitarray[0] = ['stranwberry', 'orange'];
+fruitarray[1] = ['lime', 'peach', 'banana'];
+fruitarray[2] = ['tangerine', 'apricot'];
+console.log('array',fruitarray.concat());
+var newArray = fruitarray.concat.apply([], fruitarray);
+console.log(newArray);
+```
+* [apply()与call()的区别](http://www.cnblogs.com/lengyuehuahun/p/5643625.html)
+* [如何理解和熟练运用js中的call及apply？](https://www.zhihu.com/question/20289071)
+    * `obj.call(thisObj, arg1, arg2, ...);`
+    * `obj.apply(thisObj, [arg1, arg2, ...]);`
+* call() & apply()，动态改变this
+```
+function add(a, b) {
+	console.log('add', this);
+}
+function sum(a, b) {
+	console.log('sum', this);
+}
+add(1, 2);  //Window
+sum(1, 2);  //Window
+
+add.call(sum, 1, 2);  //sum(a, b)
+sum.call(add, 1, 2);  //add(a ,b)
+```
+* arguments装换为数组, 返回的是数组，但是arguments本身保持不变
+```
+var arg = [].slice.call(arguments);
+// [].slice.call(document.getElementsByTagName('li'));
+```
+* 借用别人的方法
+
+```
+var foo = {
+	name: 'jack',
+	showName: function() {
+		console.log('this name:',this.name);
+	}
+}
+var bar = {
+	name: 'rose'
+}
+foo.showName();  //jack
+foo.showName.call(bar);  //rose
+```
+* 实现继承
+
+```
+var Student = function(name, age, high) {
+	Person.call(this, name, age);
+	this.high = high;
+}
+```
+* 封装对象保证this的指向
+```
+var _this = this;
+_this.$box.on('mousedown', function()) {
+	return _this.fndown.apply(_this);
+}
+```
+#### <h4 id="2-3">2.3 删除或替换数组元素</h4>
 
 ## [返回目录](#目录)
