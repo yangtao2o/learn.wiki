@@ -1,1 +1,1 @@
-Learning
+[HOME](https://github.com/yangtao2o/learninglog/wiki)
