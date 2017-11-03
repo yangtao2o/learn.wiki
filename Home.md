@@ -1,4 +1,4 @@
-# My Learning Tasks 
+# Learning Tasks 
 ## 2017年下半年技术学习计划 
 * 主攻**JS基础知识**，攻读《高级三》
 * **Bootstrap**，结合实际项目，熟练掌握栅格系统，响应式布局，组件化思维，插件组件等
@@ -8,10 +8,9 @@
 * **NodeJs**，公司部分项目使用的语言
 * **PHP**，目前公司后端语言
 * **移动端方向**，现在以及未来的主要方向
-## My Learning Book
+## Learning Book
 * [JavaScript经典实例](JavaScript经典实例)
-## My Log
-
+## Log
 * [2017/11](201711)
 * [2017/10](201710)
 * [2017/09](201709)
