@@ -47,7 +47,7 @@
 
 * 基本类型变量严格等于字面值，而对象实例则不会，因为基本类型是按值来比较的，而值是字面值
 
-```
+```javascript
 var num1 = 123;
 var num2 = new Number(123);
 console.log(typeof num1);  //number 
@@ -60,7 +60,7 @@ console.log(typeof num2);  //object
 * **[substring()](http://www.w3school.com.cn/jsref/jsref_substring.asp)** 方法用于提取字符串中介于两个指定下标之间的字符。
 * **[split()](http://www.w3school.com.cn/jsref/jsref_split.asp)** 方法用于把一个字符串分割成字符串数组。
 
-```
+```javascript
 var sentence = 'This is one sentence. This is a sentence with a list of items: cherries, oranges, apples, bananas. That was the list of items.';
 var start = sentence.indexOf(':');
 var end = sentence.indexOf('.', start+1);
@@ -77,7 +77,7 @@ console.log(fruits);  //["cherries", "oranges", "apples", "bananas"]
 #### <h4 id="1-3">1.3 检查一个存在的、非空的字符串</h4>
 * 想要验证一个变量已经定义了，是一个字符串，并且它不为空
 
-```
+```javascript
 if(typeof unknowVariable === 'string' && unknowVariable.length > 0) {...}
 ```
 #### <h4 id="1-4">1.4 插入特殊字符</h4>
@@ -115,7 +115,7 @@ if(typeof unknowVariable === 'string' && unknowVariable.length > 0) {...}
 | (x) | 捕获括号 | 记住匹配的字符  |
 
 
-```
+```javascript
 var searchString = "Now is the time, this is the tame";
 var re = /t\w{2}e/g;
 var replacement = searchString.replace(re, 'place');
@@ -126,7 +126,7 @@ console.log(replacement);  //Now is the place, this is the place
 * RegExp **[exec()](http://www.w3school.com.cn/jsref/jsref_exec_regexp.asp)** 方法用于检索字符串中的正则表达式的匹配
 * RegExpObject.exec(string)
 * 返回一个数组，其中存放匹配的结果。如果未找到匹配，则返回值为 null
-```
+```javascript
 var searchString2 = "Now is the time and this is the time and that is the time";
 var parttern = /t\w*e/g;  //\w 匹配任何单词字符
 var matchArray;
@@ -146,7 +146,7 @@ console.log(str);
 // at 53 we found time
 ```
 
-```
+```javascript
 //实例1-1
 document.getElementById("searchSubmit").onclick = function() {
 
@@ -196,7 +196,7 @@ document.getElementById("searchSubmit").onclick = function() {
 | $$ | 允许替换中有一个字面值美元符号($) |
 | $n | 插入使用RegExp的第n次捕获圆括号的值 |
 
-```
+```javascript
 var myName = "Tao Yang";
 var nameRe = /^(\w+)\s(\w+)$/;
 var myNewName = myName.replace(nameRe, "$2 $1");
@@ -206,7 +206,7 @@ console.log(myNewName);  //Yang Tao
 #### <h4 id="1-8">1.8 使用命名实体来替代HTML标签</h4>
 * 使用正则表达式把尖括号(<>)转换为命名的实体：&lt;和&gt;
 
-```
+```javascript
 var pieceOfHtml = "<p>This is a <span>paragraph</span></p>";
 pieceOfHtml = pieceOfHtml.replace(/</g, "&lt;");
 pieceOfHtml = pieceOfHtml.replace(/>/g, "&gt;");
@@ -214,7 +214,7 @@ console.log(pieceOfHtml); //&lt;p&gt;This is a &lt;span&gt;paragraph&lt;/span&gt
 ```
 #### <h4 id="1-9">1.9 ISO 8610格式的日期转换为Date对象可接受的一种形式</h4>
 
-```
+```javascript
 var dtstr = "2014-3-04T19:35:32Z";
 dtstr = dtstr.replace(/\D/g, " ");
 console.log(dtstr);  //2014 3 04 19 35 32
@@ -228,7 +228,7 @@ console.log(convdt.toString());  //Wed Mar 05 2014 03:35:32 GMT+0800 (中国标�
 #### <h4 id="1-10">1.10 使用带有定时器的函数闭包</h4>
 * 使用一个匿名函数作为setInterval()或setTimeout()方法调用的第一个参数
 
-```
+```javascript
 var intervalId = null;
 document.getElementById("redbox").addEventListener('click', startBox, false);
 function startBox() {
@@ -249,7 +249,7 @@ function startBox() {
 * 在第一个事件发生的时候，创建一个Date对象，当第二个时间发生的时候，创建一个新的Date对象，并且从第二个对象中减去第一个对象。两者之间的差以毫秒表示的，要转换为秒，就除以1000
 * 两个日期可以相减，但是相加就成了拼接字符串
 
-```
+```javascript
 var firstDate = new Date();
 setTimeout(function() {
     doEvent(firstDate);
@@ -264,7 +264,7 @@ function doEvent() {
 #### <h4 id="1-12">1.12 十进制数转化为十六进制值</h4>
 * 使用Number对象的 **[toString()](http://www.w3school.com.cn/jsref/jsref_toString_boolean.asp)** 方法
 
-```
+```javascript
 var num = 255;
 console.log(num.toString(16));  //ff
 ```
@@ -274,7 +274,7 @@ console.log(num.toString(16));  //ff
 * 如果你需要返回所有的元素，请使用 querySelectorAll() 方法替代
 * 全局函数 **[parseInt()](http://www.runoob.com/jsref/jsref-parseint.html)** 和 **[parseFloat()](http://www.runoob.com/jsref/jsref-parsefloat.html)** 都把字符串转化为数字
 
-```
+```javascript
 var sum = 0;
 //使用querySelectorAll找到第二列的所有单元格
 var cells = document.querySelectorAll("td:nth-of-type(2)");
@@ -285,33 +285,33 @@ for(var i=0, l=cells.length; i<l; i++) {
 #### <h4 id="1-14">1.14 在角度和弧度之间转换</h4>
 * 将角度转换为弧度
 
-```
+```javascript
 var radians = degrees * (Math.PI / 180);
 
 ```
 * 将弧度转化为角度
 
-```
+```javascript
 var degrees = radians * (180 / Math.PI);
 ```
 #### <h4 id="1-15">1.15 找到页面元素可容纳的一个圆的半径和圆心</h4>
 * [Math.min(x,y)](http://www.w3school.com.cn/jsref/jsref_min.asp)方法可返回指定的数字中带有最低值的数字。
 * 求出宽度和高度中较小的一个，用其除以2得到半径
 
-```
+```javascript
 var circleRadius = Math.min(elemengWidth, elemengHeight) / 2;
 ```
 
 * 给指定页面元素的宽度、高度，通过将二者都除以2来找到其中心点
 
-```
+```javascript
 var x = elemengWidth / 2;
 var y = elemengHeight / 2;
 ```
 * [Window.getComputedStyle()](https://developer.mozilla.org/zh-CN/docs/Web/API/Window/getComputedStyle)方法给出应用活动样式表后的元素的所有CSS属性的值，并解析这些值可能包含的任何基本计算。
 * [getComputedStyle()](http://www.zhangxinxu.com/wordpress/2012/05/getcomputedstyle-js-getpropertyvalue-currentstyle/)
 
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -360,14 +360,14 @@ var y = elemengHeight / 2;
 #### <h4 id="1-16">1.16 计算圆弧的长度</h4>
 * 给定了一个圆的半径及圆弧角的角度值，求该圆弧的长度
 * 使用`Math.PI`把角度转换为弧度，并在公式中使用该结果来求得圆弧的长度
-```
+```javascript
 var radians = degrees * (Math.PI / 180);
 var arclength = radians * radians;
 ```
 ### <h3 id="chapter-two">第2章 JavaScript数组</h3>
 #### <h4 id="2-1">2.1 在数组中搜索</h4>
 * `indexOf()、lastIndexOf()`
-```
+```javascript
 var animals = new Array('dog', 'cat', 'seal', 'elephant', 'walrus', 'lion');
 var index = animals.indexOf('cat');
 var index2 = animals.lastIndexOf('lion');
@@ -375,7 +375,7 @@ console.log('i',index);  //1
 console.log('i2',index2);  //5
 ```
 * [findIndex()](http://www.runoob.com/jsref/jsref-findindex.html) 方法返回传入一个测试条件（函数）符合条件的数组第一个元素位置。
-```
+```javascript
 var nums = [2, 4, 199, 80, 400, 30, 90];
 var over = nums.findIndex(function(ele) {
 	return (ele >= 100);
@@ -387,7 +387,7 @@ console.log('nums',nums[over]);  //199
 
 * concat() 方法用于连接两个或多个数组。该方法不会改变现有的数组，而仅仅会返回被连接数组的一个副本。
     * `arrayObject.concat(arrayX,arrayX,......,arrayX)`
-```
+```javascript
 var fruitarray = [];
 fruitarray[0] = ['stranwberry', 'orange'];
 fruitarray[1] = ['lime', 'peach', 'banana'];
@@ -401,7 +401,7 @@ console.log(newArray);
     * `obj.call(thisObj, arg1, arg2, ...);`
     * `obj.apply(thisObj, [arg1, arg2, ...]);`
 * call() & apply()，动态改变this
-```
+```javascript
 function add(a, b) {
 	console.log('add', this);
 }
@@ -415,13 +415,13 @@ add.call(sum, 1, 2);  //sum(a, b)
 sum.call(add, 1, 2);  //add(a ,b)
 ```
 * arguments装换为数组, 返回的是数组，但是arguments本身保持不变
-```
+```javascript
 var arg = [].slice.call(arguments);
 // [].slice.call(document.getElementsByTagName('li'));
 ```
 * 借用别人的方法
 
-```
+```javascript
 var foo = {
 	name: 'jack',
 	showName: function() {
@@ -436,14 +436,14 @@ foo.showName.call(bar);  //rose
 ```
 * 实现继承
 
-```
+```javascript
 var Student = function(name, age, high) {
 	Person.call(this, name, age);
 	this.high = high;
 }
 ```
 * 封装对象保证this的指向
-```
+```javascript
 var _this = this;
 _this.$box.on('mousedown', function()) {
 	return _this.fndown.apply(_this);
@@ -452,7 +452,7 @@ _this.$box.on('mousedown', function()) {
 #### 2017/11/04/六
 #### <h4 id="2-3">2.3 删除或替换数组元素</h4>
 * [splice()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/splice) 方法与 [slice()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) 方法的作用是不同的，splice() 方法会直接对数组进行修改。
-```
+```javascript
 var animals = new Array('dog', 'cat', 'rabbit', 'pig', 'apple');
 // 从数组删除元素
 animals.splice(animals.indexOf('apple'), 1);
@@ -475,7 +475,7 @@ console.log(charSets); //["bb", "cd", "cc", "dd"]
 
 #### <h4 id="2-4">2.4 提取一个数组中的一部分</h4>
 * 不更改原数组，使用[slice()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
-```
+```javascript
 var animals = new Array('dog', 'cat', 'rabbit', 'pig', 'apple');
 var newAnimals = animals.slice(1, 2);
 console.log(animals);  //["dog", "cat", "rabbit", "pig", "apple"]
@@ -484,7 +484,7 @@ console.log(newAnimals);  //["cat"]
 
 #### <h4 id="2-5">2.5 对每一个数组元素应用一个函数</h4>
 * [Array.prototype.forEach()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/TypedArray/forEach)
-```
+```javascript
 var charSets = ["ab", "bb", "cd", "ab", "cc", "ab", "dd", "ab"];
 charSets.forEach(function(element, index, array) {
 	if(element == 'ab') array[index] = '**';
@@ -495,7 +495,7 @@ console.log(charSets);  //["**", "bb", "cd", "**", "cc", "**", "dd", "**"]
 #### <h4 id="2-6">2.6 使用forEach()和call()遍历querySelectorAll()的结果</h4>
 * [querySelectorAll()](https://developer.mozilla.org/zh-CN/docs/Web/API/Element/querySelectorAll)
 * 可以将forEach()强制和一个NodeList一起使用
-```
+```javascript
 var cells = document.querySelectorAll('td + td');
 [].forEach.call(cells, function(cell) {
 	sum += parseFloat(cell.firstChild.data);
@@ -506,7 +506,7 @@ var cells = document.querySelectorAll('td + td');
 * [map()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/map)方法创建一个新数组，其结果是该数组中的每个元素都调用一个提供的函数后返回的结果。
 * 与forEach()不同，不会修改原数组，但是必须返回一个值
 
-```
+```javascript
 var decArray = [23, 3, 24, 45, 500, 9, 70];
 var hexArray = decArray.map(function(ele) {
 	return ele.toString(16);
@@ -517,7 +517,7 @@ console.log(hexArray);  //["17", "3", "18", "2d", "1f4", "9", "46"]
 #### <h4 id="2-8">2.8 创建一个过滤后的数组</h4>
 * [filter()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) 方法创建一个新数组, 其包含通过所提供函数实现的测试的所有元素。 
 
-```
+```javascript
 var charSet = ['**', 'bb', 'cc', '**', 'cd'];
 var newArray = charSet.filter(function(element, index, array) {
 	return element != "**";
@@ -529,7 +529,7 @@ console.log(newArray);  //["bb", "cc", "cd"]
 * [some()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/some) 方法确保至少某些元素符合该条件
 * 区别：every()方法只要函数返回一个false值，处理就会结束，而some()方法会继续测试每个元素，直至返回true，此时，不再验证其他元素，即可返回ture
 
-```
+```javascript
 function testValue(element, index, array) {
 	var testExp = /^[a-zA-Z]+$/;
 	return testExp.test(element);
@@ -549,7 +549,7 @@ console.log(result2);  //true
 #### <h4 id="2-10">2.10 使用一个关联数组来存储表单元素名和值</h4>
 
 * [keys()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/keys) 方法返回一个新的Array迭代器，它包含数组中每个索引的键。
-```
+```javascript
 var elemArray = {};
 var elem = document.forms[0].elements[0];
 elemArray[elem.id] = elem.value;
@@ -568,7 +568,7 @@ Object.keys(elemArray).forEach(function(key) {
 #### <h4 id="3-1">3.1 放置函数并提升</h4>
 * 声明式函数，可以放置在代码中的任何位置；函数表达式，必须将其放置在使用函数的位置之前
 
-```
+```javascript
 // 在声明一个变量之前打印a
 console.log('a', a);  //undefined
 var a;
@@ -593,7 +593,7 @@ var mytest2 = function() {
 
 #### <h4 id="3-2">3.2 把一个函数当做参数传递给另一个函数</h4>
 
-```
+```javascript
 function otherFunction(x, y, z) {
 	x(y, z);
 }
@@ -606,7 +606,7 @@ otherFunction(param, "Hello", "World");
     * **函数式编程：** 对应用程序复杂性进行抽象的一种方式，使用整齐、干净的函数调用替代了复杂的循环和条件语句（代码可读性高）
     * 比如：将数组中的所有数字相加
 
-```
+```javascript
 // for循环相加
 var nums = [1, 34, 3, 15, 4, 18];
 var sum = 0;
@@ -627,7 +627,7 @@ console.log('sum2', sum2);  //75
     * 想要实现一个函数，它递归地遍历一个数组并返回一个反向的数组字符串
     * 缺点：递归很消耗内存
 
-```
+```javascript
 // 阶乘
 function factorial(n) {
 	return n == 1 ? n : n * factorial(n - 1);
@@ -664,7 +664,7 @@ console.log('numStr', numStr);  //1 2 3 4
     * 第二次同样地调用了 `callBack()`
     * 第三次调用 `callBack()` 的时候，回调函数中的调用针对第一次 `callBack()` ，并使用了第一次函数调用的最终结果：6
 
-```
+```javascript
 <script type="text/javascript">
 function factorial(n) {
 	console.log('n', n);
