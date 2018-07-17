@@ -1,4 +1,20 @@
 # Learning Tasks 
+## 2018年下半年前端学习计划
+* Hexo博客系统学习并优化个人博客
+* jquery源码学习
+    * [jQuery源码解析（架构与依赖模块）](http://www.imooc.com/learn/172)
+
+* JavaScript理论继续学习
+    * 《js高级程序设计（第三版）》
+    * 《ES6 标准入门（第3版）》---[ECMAScript 6 入门](http://es6.ruanyifeng.com/)
+* webpack搭建学习
+    * [使用 webpack 定制前端开发环境](https://juejin.im/book/5a6abad5518825733c144469)
+* vue全家桶继续学习
+    * 《Vue.js权威指南》
+    * [Vue资料汇总](https://www.jianshu.com/p/afd8e1db7d9b)
+* 网络协议等基础理论学习
+    * 《图解HTTP》
+
 ## 2018年上半年前端学习计划
 * Vue.js
 * ES6 + ES5
