@@ -1,4 +1,17 @@
 # Learning Tasks 
+## 2019年上半年前段学习计划
+### 书籍
+1. 《Vue.js实战》
+2. 《Vue.js权威指南》
+3. 《深入理解ES6》
+4. 《ES6 标准入门（第3版）》---[ECMAScript 6 入门](http://es6.ruanyifeng.com/)
+5. 《新时期的Node.js入门》
+6. 《算法图解》
+### 技术
+* Vue + Node + ES6
+### 博客
+* 个人博客 + 掘金 + GitHub
+***
 ## 2018年下半年前端学习计划
 * Hexo博客系统学习并优化个人博客
 * jquery源码学习
