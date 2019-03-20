@@ -1,5 +1,8 @@
 # Learning Tasks 
 ## 2019年上半年前段学习计划
+#### 20190320
+* 阅读狼叔的[《2019 年大前端技术趋势深度解读》](https://www.infoq.cn/article/K_RFbwfff5MugJXixYDQ)大方向：
+    * 三大框架标准化、TS、小程序、Nodejs
 ### 书籍
 1. 《Vue.js实战》
 2. 《Vue.js权威指南》
